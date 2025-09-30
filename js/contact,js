@@ -1,0 +1,22 @@
+document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("contact-form");
+  const popup = document.getElementById("popup");
+  const closeBtn = document.querySelector(".popup .close");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault(); // evita que recargue
+    popup.style.display = "flex"; // muestra el popup
+    form.reset(); // limpia el formulario
+  });
+
+  closeBtn.addEventListener("click", () => {
+    popup.style.display = "none";
+  });
+
+  // cerrar si se hace click fuera del contenido
+  window.addEventListener("click", (e) => {
+    if (e.target === popup) {
+      popup.style.display = "none";
+    }
+  });
+});

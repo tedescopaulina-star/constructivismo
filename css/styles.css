@@ -1,0 +1,791 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@400;600;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+  background-color: #b22222;
+  padding: 0 30px; 
+}
+
+.topbar {
+  display: flex;
+  align-items: center;  
+  justify-content: space-between;
+  height: 70px;  
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.logo img {
+  height: 65px; 
+  width: auto;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 8px 10px;
+  border-radius: 4px;
+  transition: color 0.3s ease, background 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Menú navegación */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: color 0.3s ease, background 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: #000; 
+  color: #fff;
+}
+
+/* ---------------- SECCIONES GENERALES ---------------- */
+section, main {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #b22222;
+  margin-bottom: 15px;
+  border-left: 6px solid #1a4ba3;
+  padding-left: 10px;
+}
+
+h3 {
+  font-family: 'Oswald', sans-serif;
+  color: #111;
+  margin: 20px 0 10px;
+}
+
+p {
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+ul li {
+  margin-bottom: 10px;
+}
+
+blockquote {
+  border-left: 6px solid #b22222;
+  padding-left: 15px;
+  font-style: italic;
+  color: #1a4ba3;
+  margin: 20px 0;
+  font-family: 'Oswald', sans-serif;
+}
+
+/* ---------------- BANNER ---------------- */
+.banner {
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+}
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+.banner-text {
+  background: #b22222;
+  color: #111;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 12px 0;
+}
+
+/* ---------------- INTRO HOME ---------------- */
+.intro {
+  max-width: 1100px;
+  margin: 40px auto;
+  text-align: left;
+  padding: 0 20px;
+}
+.intro h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.2rem;
+  color: #b22222;
+  margin-bottom: 20px;
+}
+.intro p {
+  margin-bottom: 18px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #222;
+}
+
+/* ---------------- HISTORIA ---------------- */
+.timeline {
+  margin: 60px auto;
+  padding: 0 20px;
+  max-width: 900px;
+}
+.timeline h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #b22222;
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  border-bottom: 3px solid #1a4ba3;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.timeline-container {
+  position: relative;
+  padding-left: 30px;
+  border-left: 4px solid #b22222;
+}
+.timeline-item {
+  margin-bottom: 40px;
+  position: relative;
+}
+.timeline-date {
+  position: absolute;
+  left: -90px;
+  top: 0;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1a4ba3;
+}
+.timeline-content {
+  background: #f8f8f8;
+  border: 2px solid #111;
+  padding: 15px 20px;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+.timeline-content:hover {
+  transform: translateX(10px);
+  border-color: #b22222;
+}
+.timeline-content h3 {
+  margin-bottom: 10px;
+  color: #b22222;
+  font-family: 'Oswald', sans-serif;
+}
+.timeline-content p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Galería de la página Historia */
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  height: auto;         
+  border: 3px solid #111;
+  border-radius: 4px;
+  object-fit: contain; 
+}
+
+
+/* ---------------- ARTISTAS ---------------- */
+.artistas {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+.artista {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #111;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer; 
+}
+.artistas h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #b22222;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.artistas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.artista {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #111;
+  border-radius: 6px;
+  background: #fff;
+}
+.artista img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.artista:hover img {
+  transform: scale(1.1);
+}
+.artista .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(178, 34, 34, 0.9);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  text-align: center;
+  padding: 10px;
+}
+.artista:hover .overlay {
+  opacity: 1;
+}
+
+/* ---------------- MODAL BIOGRAFÍA ---------------- */
+.modal {
+  display: none; /* oculto por defecto */
+  position: fixed;
+  z-index: 2000;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding-top: 60px;
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: auto;
+  padding: 30px;
+  border: 3px solid #b22222;
+  width: 90%;             
+  max-width: 900px;       
+  border-radius: 6px;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+  position: relative;
+}
+
+/* Título */
+.modal-content h2 {
+  font-family: 'Oswald', sans-serif;
+  color: #b22222;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  border-left: 6px solid #1a4ba3;
+  padding-left: 10px;
+}
+
+.modal-content p {
+  color: #333;
+}
+
+/* Botón cerrar */
+.close {
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  background: #b22222;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: background 0.3s;
+}
+
+
+.close:hover {
+  background: #1a4ba3;
+}
+
+/* ---------------- OBRAS ---------------- */
+.obras {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+.obras h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #b22222;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.obras-grid {
+  column-count: 4;
+  column-gap: 20px;
+}
+@media (max-width: 1000px) {
+  .obras-grid { column-count: 3; }
+}
+@media (max-width: 700px) {
+  .obras-grid { column-count: 2; }
+}
+@media (max-width: 500px) {
+  .obras-grid { column-count: 1; }
+}
+.obra {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 20px;
+  border: 3px solid #111;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+  break-inside: avoid;
+}
+.obra img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.obra:hover img {
+  transform: scale(1.05);
+}
+.obra .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(178, 34, 34, 0.9);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  text-align: center;
+  padding: 10px;
+}
+.obra:hover .overlay {
+  opacity: 1;
+}
+
+.close:hover {
+  color: #b22222; /* rojo al hover */
+}
+
+#caption {
+  margin-top: 15px;
+  text-align: center;
+  color: #ccc;
+  font-size: 1.1rem;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ---------------- MODAL OBRAS ---------------- */
+.modal-obras {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-obras-content {
+  position: relative;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  max-width: 800px;
+  text-align: center;
+  border: 4px solid #b22222;
+}
+
+.modal-obras-content img {
+  max-width: 100%;
+  max-height: 500px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.modal-obras-content h3 {
+  font-family: 'Oswald', sans-serif;
+  color: #b22222;
+  margin-bottom: 10px;
+}
+
+.modal-obras-content p {
+  font-family: 'Inter', sans-serif;
+  color: #111;
+  font-size: 1rem;
+}
+
+/* Botón de cierre arriba a la izquierda */
+.close-obras {
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  background: #b22222;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: background 0.3s;
+}
+
+.close-obras:hover {
+  background: #1a4ba3;
+}
+
+.obra {
+  cursor: pointer;
+}
+
+/* ---------------- FORMULARIO ---------------- */
+form {
+  background: #f8f8f8;
+  padding: 20px;
+  border: 2px solid #1a4ba3;
+  border-radius: 6px;
+}
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-family: 'Oswald', sans-serif;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #111;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+}
+form button {
+  background: #b22222;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+form button:hover {
+  background: #1a4ba3;
+}
+
+/* --- CONTACTO --- */
+.contacto {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.contacto h2 {
+  font-family: 'Oswald', sans-serif;
+  color: #b22222;
+  margin-bottom: 15px;
+}
+
+.contacto p {
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* --- Popup --- */
+.popup {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 6px;
+  text-align: center;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  color: #111;
+  position: relative;
+}
+
+.popup .close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #b22222;
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+  background: #b22222;
+  color: #fff; 
+  padding: 15px 30px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-left p {
+  margin: 0;
+  color: #fff; 
+  font-size: 0.9rem;
+}
+
+.footer-center {
+  text-align: center;
+  flex-grow: 1;
+}
+
+.footer-center a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer-center a:hover {
+  color: #000; 
+}
+
+/* ---------------- FILOSOFÍA ---------------- */
+.filosofia {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.texto-filosofia h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #b22222;
+  margin-bottom: 20px;
+}
+
+.texto-filosofia p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+  text-align: left;
+}
+
+/* Infografía */
+.infografia {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.infografia h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #b22222;
+  margin-bottom: 30px;
+}
+
+.infografia-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Responsivo: se apilan en pantallas chicas */
+@media (max-width: 900px) {
+  .infografia-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .infografia-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.principio {
+  background: #f8f8f8;
+  border: 2px solid #111;
+  border-radius: 6px;
+  padding: 20px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.principio:hover {
+  transform: translateY(-5px);
+  border-color: #b22222;
+}
+
+.icono {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.banner-text {
+  background: #b22222; 
+  color: #111;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 20px 0;
+
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-text p {
+  max-width: 900px;   
+  text-align: center; 
+  margin: 0;
+  line-height: 1.3;  
+}
+
+/* ---------------- NAV VISUAL ---------------- */
+.nav-visual {
+  margin: 60px auto;
+  max-width: 1200px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.nav-visual h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #b22222;
+  margin-bottom: 30px;
+}
+
+.nav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.nav-card {
+  position: relative;
+  display: block;
+  border: 3px solid #111;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.nav-card span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(178, 34, 34, 0.9);
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.3rem;
+  padding: 10px;
+  text-align: center;
+}
+
+.nav-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
